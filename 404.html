@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Page not found - Emran Ali's personal website.">
+    <meta name="author" content="Emran Ali">
+    <meta name="robots" content="noindex, follow">
+    <title>Page Not Found - Emran Ali</title>
+
+    <!-- Static favicon (ICO format) -->
+    <link rel="icon" sizes="32x32" type="image/x-icon" href="/assets/img/Emran_Ali_Logo_Fav.ico">
+
+    <!-- Static favicon (Apple format) -->
+    <link rel="apple-touch-icon" type="image/x-icon" href="/assets/img/Emran_Ali_Logo_Fav.ico">
+
+    <!-- Vendor CSS Files (local only, root-absolute so this page works at any URL depth) -->
+    <link href="/assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="/assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Main CSS Files -->
+    <link href="/assets/css/style.css" rel="stylesheet">
+    <link href="/assets/css/style_custom.css" rel="stylesheet">
+</head>
+
+<body class="page-404">
+
+<!-- 404 page is intentionally standalone: it must not depend on the JSON data engine. -->
+<main id="notfound-container">
+    <div id="notfound-container2" class="d-flex align-items-center justify-content-center" style="min-height: 80vh;">
+        <div class="error-content text-center">
+            <img src="/assets/img/Emran_Ali_Logo2.gif" alt="Emran Ali Logo" style="height: 130px;" class="mb-4">
+            <h1 class="display-1 fw-bold text-primary">404</h1>
+            <h2 class="fw-bold mb-3">Oops! The Requested Page Not Found</h2>
+            <p class="text-secondary mb-4 mx-auto" style="max-width: 500px;">
+                The information you are looking for might have been removed,
+                had its name changed, or is temporarily unavailable.
+            </p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a href="/" class="btn btn-primary px-4 py-2 fw-bold rounded-pill">
+                    <i class="bi bi-house-door me-2" aria-hidden="true"></i> Back to Homepage
+                </a>
+                <button type="button" id="back-btn" class="btn btn-outline-secondary px-4 py-2 fw-bold rounded-pill">
+                    <i class="bi bi-backspace me-2" aria-hidden="true"></i> Back to Previous Page
+                </button>
+            </div>
+        </div>
+    </div>
+</main>
+
+<a href="#notfound-container" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Scroll to top">
+    <i class="bi bi-arrow-up-short" aria-hidden="true"></i>
+</a>
+
+<script src="/assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script>
+    (function () {
+        var backBtn = document.getElementById('back-btn');
+        if (backBtn) {
+            backBtn.addEventListener('click', function () {
+                if (window.history.length > 1) {
+                    window.history.back();
+                } else {
+                    window.location.href = '/';
+                }
+            });
+        }
+    })();
+</script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://emran.humachlab.com/sitemap.xml
